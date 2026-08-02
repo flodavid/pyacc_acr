@@ -9,6 +9,10 @@ acc_wrapper.exe: acc_wrapper.c
 	$(MINGW_PFX)-gcc $< -o $@ -O0 -msse2 # -shared-libgcc
 	# $(MINGW_PFX)-strip --strip-unneeded $@
 
+acpmf_wrapper.exe: acpmf_wrapper.c
+	$(MINGW_PFX)-gcc $< -o $@ -O0 -msse2 # -shared-libgcc
+	# $(MINGW_PFX)-strip --strip-unneeded $@
+
 _acc.exe: acc_exe.c
 	$(MINGW_PFX)-gcc $< -o $@ -O0 -msse2 # -shared-libgcc
 	# $(MINGW_PFX)-strip --strip-unneeded $@
